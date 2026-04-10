@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Saya</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .card {
+            background: white;
+            width: 320px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            animation: fadeIn 1.5s ease;
+        }
+
+        img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            animation: zoomIn 1s ease;
+        }
+
+        h1 {
+            margin: 10px 0;
+        }
+
+        p {
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #4facfe;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #007bff;
+            transform: scale(1.1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0); }
+            to { transform: scale(1); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <img src="RIK.jpg" alt="Foto Profil">
+
+        <h1>Nama Kamu</h1>
+        <p><b>Sekolah:</b> SMK KOMPUTAMA MAJENANG</p>
+        <p><b>Jurusan:</b>12 TJKT 2</p>
+        <p><b>Hobi:</b> olahraga </p>
+        <p><b>Cita-cita:</b> peternak </p>
+
+        <a href="https://www.instagram.com/bangardi327?igsh=MWdsemxuOW00Yzd0Nw==" class="btn">Follow Me</a>
+    </div>
+
+</body>
+</html>
